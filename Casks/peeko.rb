@@ -1,6 +1,6 @@
 cask "peeko" do
-  version "0.16.0"
-  sha256 "99505aa4890c5eef0ed08811afe51cf354bedc76acbec6051de98d9596133702"
+  version "0.17.0"
+  sha256 "4968688b4e5a644b09144681ac093de1efb20ff06387ec6f39ba835cfd4d4aea"
 
   url "https://github.com/dqdq4197/homebrew-tap/releases/download/peeko-#{version}/Peeko-#{version}.zip"
   name "Peeko"
