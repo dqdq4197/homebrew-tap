@@ -19,4 +19,6 @@ brew update
 brew upgrade --cask peeko
 ```
 
-Homebrew 없이 쓰려면 [Releases](https://github.com/dqdq4197/homebrew-tap/releases)에서 zip을 받아 압축을 풀고 Peeko를 응용 프로그램 폴더로 옮기세요.
+Homebrew 없이 쓰려면 [Peeko 릴리즈](https://github.com/dqdq4197/peeko/releases/latest)에서 zip을 받아 압축을 풀고 Peeko를 응용 프로그램 폴더로 옮기세요.
+
+새 버전 소식과 이슈는 [dqdq4197/peeko](https://github.com/dqdq4197/peeko)에 있습니다. 이 저장소에는 brew가 읽는 설치 정보만 둡니다.
