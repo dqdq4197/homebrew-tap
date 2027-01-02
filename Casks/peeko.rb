@@ -1,6 +1,6 @@
 cask "peeko" do
-  version "0.31.0"
-  sha256 "e58ff2eada8a046adbeb986524dbd99144cd5bfb2d520168eab941a4e1c1a7be"
+  version "0.32.0"
+  sha256 "f88a09fac76402ce2118586cb4c1eb6a0de31232f880a2902b4a7877cca6573a"
 
   url "https://github.com/dqdq4197/peeko/releases/download/v#{version}/Peeko-#{version}.zip"
   name "Peeko"
